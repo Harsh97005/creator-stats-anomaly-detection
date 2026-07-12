@@ -1,0 +1,6 @@
+data/*.csv
+data/*.json
+results/*.csv
+results/charts/*.png
+__pycache__/
+*.pyc
